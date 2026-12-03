@@ -1079,27 +1079,27 @@ wheels = [
 
 [[package]]
 name = "tox-uv"
-version = "1.37.7"
+version = "1.37.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "tox-uv-bare" },
     { name = "uv" },
 ]
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/52/24/ba4c9829ef4183d0b1da35db17009b8dc88389f060007118c4d935e8070f/tox_uv-1.37.7-py3-none-any.whl", hash = "sha256:ab2a06e336d12b40a0de3b157ba52032762204c863343dcc57b6f3b77bec337b", size = 7995, upload-time = "2026-11-07T08:14:26.49Z" },
+    { url = "https://files.pythonhosted.org/packages/8e/bf/5883b9b607b29715c63e603b762790d633a671667c6929f671d9764b4199/tox_uv-1.37.10-py3-none-any.whl", hash = "sha256:bf825377e603bfe66dd5dbb2a42294edf8711ad7a91e098114d3ca497a512fd1", size = 66317, upload-time = "2026-11-27T20:55:01.804Z" },
 ]
 
 [[package]]
 name = "tox-uv-bare"
-version = "1.37.7"
+version = "1.37.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
     { name = "tox" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/78/9f/cc5a6323ce97973dade2ce6c1e31c943cec5652bf46edda5429785b44c5c/tox_uv_bare-1.37.7.tar.gz", hash = "sha256:2453b801163e8b0e128aa73c6057aa1eb635d0919166b2b7b2e93a62006bbd6e", size = 39291, upload-time = "2026-11-07T08:14:29.197Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1f/2c/f662d7faa203425cdea912287e0c58f399caa60a1293f0e1eddf115939b0/tox_uv_bare-1.37.10.tar.gz", hash = "sha256:5efd1b2d4ca72eb61968a1747d6acb4f0542b530fc000d6caa9a31aedb8cb499", size = 42919, upload-time = "2026-11-27T20:55:04.208Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/fe/a0/ca490d5e13ada234821c690bdd97c0ffa776d30b3d67b5786bcbb8add542/tox_uv_bare-1.37.7-py3-none-any.whl", hash = "sha256:82eb929961a8d193b05332a717c906a6c95ca21689800cbae0fe3b337cb8dfd1", size = 24542, upload-time = "2026-11-07T08:14:27.83Z" },
+    { url = "https://files.pythonhosted.org/packages/c5/50/44f7abd84421ae94bed094e54fcf812bf4ba62d746b4760a0726fc0685ac/tox_uv_bare-1.37.10-py3-none-any.whl", hash = "sha256:a883cdd80a8cada86fda2305cba3748a4ac38c929c458e92cc48971ad7c9b59a", size = 84078, upload-time = "2026-11-27T20:55:03.064Z" },
 ]
 
 [[package]]
